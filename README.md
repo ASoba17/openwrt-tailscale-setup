@@ -19,7 +19,7 @@ Automatic setup script for OpenWrt 25.12.x.
 SSH into your OpenWrt router:
 
 ```sh
-wget https://raw.githubusercontent.com/YOURNAME/openwrt-tailscale-setup/main/install-tailscale-firewall.sh
+wget https://raw.githubusercontent.com/ASoba17/openwrt-tailscale-setup/main/install-tailscale-firewall.sh
 
 chmod +x install-tailscale-firewall.sh
 
